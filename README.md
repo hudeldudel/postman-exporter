@@ -8,6 +8,12 @@ There are several exporters available for collecting metrics with Prometheus. Mo
 
 The postman exporter aims to be able to carry even complex test procedures. These should be easy to create with the widely used *Postman Platform for API Development*. It uses [Newman](https://github.com/postmanlabs/newman) (as library) to run Postman collections and provides metrics about that execution.
 
+## Grafana Dashboard
+
+A Grafana dashboard for visualizing Postman Exporter metrics is available. [Download the dashboard JSON](examples/PostmanExporterDashboard.json?raw=1) and import it into Grafana.
+
+![Postman Exporter Grafana dashboard](examples/PostmanExporterDashboard.png)
+
 ## Getting Started
 
 Prerequisites:
