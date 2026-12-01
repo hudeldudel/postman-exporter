@@ -2,11 +2,23 @@
 
 The postman exporter allows blackbox probing with [Prometheus](https://prometheus.io/) using [Postman](https://www.postman.com/) collections.
 
+## Project status
+
+Further versions of the Postman Exporter are unlikely. Postman removed its Offline Scratch Pad in 2023, and Newman, which this exporter uses to run collections, is no longer being maintained in favor of the Postman CLI.
+
+I plan to create a similar tool for [Bruno](https://www.usebruno.com/) collections. However, Bruno is currently only partially suitable for my use case because of [usebruno/bruno#4088](https://github.com/usebruno/bruno/issues/4088).
+
 ## Motivation
 
 There are several exporters available for collecting metrics with Prometheus. Most of it focus on providing whitebox metrics. The Prometheus [blackbox exporter](https://github.com/prometheus/blackbox_exporter) already allows probing of endpoints over HTTP, HTTPS, DNS, TCP and ICMP. However, it is complex or sometimes impossible to probe more sophisticated sequences of HTTP/HTTPS requests and validate its responses.
 
 The postman exporter aims to be able to carry even complex test procedures. These should be easy to create with the widely used *Postman Platform for API Development*. It uses [Newman](https://github.com/postmanlabs/newman) (as library) to run Postman collections and provides metrics about that execution.
+
+## Grafana Dashboard
+
+A Grafana dashboard for visualizing Postman Exporter metrics is available. [Download the dashboard JSON](examples/PostmanExporterDashboard.json?raw=1) and import it into Grafana.
+
+![Postman Exporter Grafana dashboard](examples/PostmanExporterDashboard.png)
 
 ## Getting Started
 

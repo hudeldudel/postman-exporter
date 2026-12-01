@@ -1,4 +1,4 @@
-FROM node:23-bookworm-slim
+FROM node:22-slim
 
 RUN mkdir /app && chown -R node:node /app
 
